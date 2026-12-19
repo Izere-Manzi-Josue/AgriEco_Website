@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="rw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AgriEco — Eco-friendly farming services in Rwanda</title>
+  <meta name="description" content="AgriEco connects Rwandan farmers with verified providers of sustainable farming services: solar irrigation, organic compost, organic pesticides and more.">
+  <meta name="theme-color" content="#1f6b3a">
+  <meta property="og:title" content="AgriEco — Eco-friendly farming services in Rwanda">
+  <meta property="og:description" content="Find verified providers of solar irrigation, organic compost, organic pesticides and more, near your farm.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#/" class="logo" aria-label="AgriEco home">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        <span>Agri<b>Eco</b></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main">
+        <div class="nav-item has-drop">
+          <a href="#/services" data-i18n="nav_services">Services</a>
+          <div class="dropdown" id="navDropdown"></div>
+        </div>
+        <a href="#/how" data-i18n="nav_how">How it works</a>
+        <a href="#/learn" data-i18n="nav_learn">Learn</a>
+        <a href="#/join" data-i18n="nav_join">Become a provider</a>
+        <a href="#/track" data-i18n="nav_track">Track request</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button data-lang="rw">RW</button>
+          <button data-lang="en">EN</button>
+          <button data-lang="fr">FR</button>
+        </div>
+        <a href="#/request" class="btn btn-accent btn-sm hide-sm" data-i18n="btn_request">Request a service</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#/" class="logo logo-light"><img src="img/logo.svg" alt="" width="36" height="36"><span>Agri<b>Eco</b></span></a>
+        <p data-i18n="footer_tag">Connecting Rwandan farmers with eco-friendly farming services.</p>
+        <div class="socials" id="socials"></div>
+      </div>
+      <div>
+        <h4 data-i18n="footer_links">AgriEco</h4>
+        <ul>
+          <li><a href="#/about" data-i18n="nav_about">About us</a></li>
+          <li><a href="#/how" data-i18n="nav_how">How it works</a></li>
+          <li><a href="#/join" data-i18n="nav_join">Become a provider</a></li>
+          <li><a href="#/learn" data-i18n="nav_learn">Learn</a></li>
+          <li><a href="#/contact" data-i18n="nav_contact">Contact</a></li>
+          <li><a href="#/privacy" data-i18n="nav_privacy">Privacy</a></li>
+          <li><a href="#/terms" data-i18n="nav_terms">Terms</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer_services">Services</h4>
+        <ul id="footerCats"></ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer_contact">Contact</h4>
+        <ul class="contact-list" id="footerContact"></ul>
+        <form class="tips-form" id="tipsForm">
+          <label for="tipsPhone" data-i18n="tips_title">Get free farming tips by SMS</label>
+          <div class="tips-row">
+            <input id="tipsPhone" type="tel" inputmode="tel" required data-i18n-ph="tips_placeholder" placeholder="07X XXX XXXX">
+            <button class="btn btn-accent btn-sm" type="submit" data-i18n="tips_btn">Get tips</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> AgriEco. <span data-i18n="rights">All rights reserved.</span></span>
+      <span data-i18n="made_in">Made in Rwanda 🇷🇼</span>
+    </div>
+  </footer>
+
+  <a class="float-wa" id="floatWa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>
+  </a>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
